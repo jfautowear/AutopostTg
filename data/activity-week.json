@@ -226,9 +226,18 @@
       "messages": 9,
       "reactions": 0,
       "score": 18
+    },
+    "8968183343": {
+      "id": 8968183343,
+      "username": null,
+      "firstName": "👽🔴⚫",
+      "lastName": null,
+      "messages": 4,
+      "reactions": 0,
+      "score": 8
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-11-28T17:44:06.812Z",
+  "updatedAt": "2026-11-28T22:58:27.125Z",
   "chatId": -1002232474263
 }
