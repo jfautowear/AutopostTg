@@ -34,9 +34,9 @@
       "username": "Andrehalim77",
       "firstName": "Budi",
       "lastName": "Santoso PIXLANDS",
-      "messages": 6,
+      "messages": 9,
       "reactions": 0,
-      "score": 12
+      "score": 18
     },
     "7661802183": {
       "id": 7661802183,
@@ -97,9 +97,9 @@
       "username": "Riswwan",
       "firstName": "@Riswan",
       "lastName": null,
-      "messages": 2,
+      "messages": 3,
       "reactions": 0,
-      "score": 4
+      "score": 6
     },
     "7330797950": {
       "id": 7330797950,
@@ -151,9 +151,9 @@
       "username": "Shirou01",
       "firstName": "Shiro",
       "lastName": "#TelomonBot",
-      "messages": 12,
+      "messages": 13,
       "reactions": 0,
-      "score": 24
+      "score": 26
     },
     "8231841888": {
       "id": 8231841888,
@@ -208,9 +208,27 @@
       "messages": 3,
       "reactions": 0,
       "score": 6
+    },
+    "6774650380": {
+      "id": 6774650380,
+      "username": "Aguslukman17",
+      "firstName": "Lukman88👁️",
+      "lastName": "Store",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
+    "6117005832": {
+      "id": 6117005832,
+      "username": "Bonbon1682",
+      "firstName": "Ridho Yudhitiawan🇲🇨",
+      "lastName": "Putra@monsterland_bot🌱SEED🐈‍⬛🏎🍅♥️🐾✌️Yescoiner💲BLM🐣 KittyMint",
+      "messages": 9,
+      "reactions": 0,
+      "score": 18
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-11-28T08:38:18.857Z",
+  "updatedAt": "2026-11-28T17:44:06.812Z",
   "chatId": -1002232474263
 }
