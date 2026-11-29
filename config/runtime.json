@@ -1,23 +1,15 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-11-28-13:00",
-  "lastPostedAt": "2026-11-28T10:13:03.951Z",
+  "lastPostedSlot": "2026-11-29-13:00",
+  "lastPostedAt": "2026-11-29T08:38:27.055Z",
   "recentContent": [
     {
-      "key": "topcoin:2026-11-28:b2",
-      "at": "2026-11-28T10:13:03.950Z",
-      "category": "topcoin",
-      "chatId": "@jfnetworknet",
-      "messageId": 1451,
-      "projectId": null
-    },
-    {
-      "key": "referral:chainers:withdraw_pol_bnb:2026-11-27",
-      "at": "2026-11-27T08:10:41.117Z",
+      "key": "referral:chainers:urus_kebun:2026-11-29",
+      "at": "2026-11-29T08:38:27.055Z",
       "category": "referral",
       "chatId": "@jfnetworknet",
-      "messageId": 1445,
+      "messageId": 1454,
       "projectId": "chainers"
     }
   ],
@@ -26,41 +18,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "slots": [
       {
         "time": "09:00",
         "kind": "referral",
-        "projectId": "beincom",
-        "angle": "airdrop_klaim",
-        "variant": 28948,
+        "projectId": "okx_bot",
+        "angle": "tanpa_pantau_chart",
+        "variant": 20088,
         "copyStyleId": "D",
         "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
         "time": "13:00",
-        "kind": "crypto",
-        "cryptoCategory": "topcoin"
+        "kind": "referral",
+        "projectId": "chainers",
+        "angle": "urus_kebun",
+        "variant": 86943,
+        "copyStyleId": "D",
+        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
         "time": "19:00",
         "kind": "referral",
-        "projectId": "grass",
-        "angle": "airdrop_cuan",
-        "variant": 1466,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+        "projectId": "beincom",
+        "angle": "airdrop_klaim",
+        "variant": 63362,
+        "copyStyleId": "C",
+        "copyStyleName": "Gaya C (Update / Social Proof)"
       },
       {
         "time": "21:00",
-        "kind": "referral",
-        "projectId": "chainers",
-        "angle": "withdraw_pol_bnb",
-        "variant": 51718,
-        "copyStyleId": "D",
-        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
+        "kind": "crypto",
+        "cryptoCategory": "topcoin"
       }
     ],
-    "createdAt": "2026-11-28T10:12:57.021Z"
+    "createdAt": "2026-11-29T08:38:20.623Z"
   }
 }
