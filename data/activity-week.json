@@ -1,219 +1,39 @@
 {
-  "weekKey": "2026-W48",
+  "weekKey": "2026-W49",
   "chatRef": "@caricuanhp",
   "users": {
-    "577408689": {
-      "id": 577408689,
-      "username": "Anargyadigitizer",
-      "firstName": "Gde Mahandika Surya Anarga",
-      "lastName": null,
-      "messages": 16,
-      "reactions": 0,
-      "score": 32
-    },
-    "652192072": {
-      "id": 652192072,
-      "username": "ZayJII",
-      "firstName": "Perlubangan",
-      "lastName": null,
-      "messages": 2,
-      "reactions": 0,
-      "score": 4
-    },
-    "1129802030": {
-      "id": 1129802030,
-      "username": "hazura0",
-      "firstName": "Miu",
-      "lastName": null,
-      "messages": 2,
-      "reactions": 0,
-      "score": 4
-    },
-    "6046806167": {
-      "id": 6046806167,
-      "username": "Andrehalim77",
-      "firstName": "Budi",
-      "lastName": "Santoso PIXLANDS",
-      "messages": 11,
-      "reactions": 0,
-      "score": 22
-    },
-    "7661802183": {
-      "id": 7661802183,
-      "username": "Roopppi",
-      "firstName": "Roopi",
-      "lastName": null,
-      "messages": 30,
-      "reactions": 0,
-      "score": 60
-    },
-    "7947129467": {
-      "id": 7947129467,
-      "username": "yuxzzalien",
-      "firstName": "⏤͟͟͞͞𝖞𝗎𝗑𝗓𝗓🪽",
-      "lastName": null,
+    "8014790966": {
+      "id": 8014790966,
+      "username": "Mas_irul",
+      "firstName": "Mas",
+      "lastName": "i",
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "8968183343": {
+      "id": 8968183343,
+      "username": null,
+      "firstName": "👽🔴⚫",
+      "lastName": null,
+      "messages": 8,
+      "reactions": 0,
+      "score": 16
     },
     "8447065352": {
       "id": 8447065352,
       "username": null,
       "firstName": "Denys",
       "lastName": "Cydo",
-      "messages": 11,
+      "messages": 2,
       "reactions": 0,
-      "score": 22
+      "score": 4
     },
-    "7953256868": {
-      "id": 7953256868,
-      "username": "Patanggung",
-      "firstName": "Essang",
-      "lastName": "Patanggung",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7704701141": {
-      "id": 7704701141,
-      "username": "ajiajot",
-      "firstName": "Jhon_starlex",
-      "lastName": "$PERIA",
-      "messages": 27,
-      "reactions": 0,
-      "score": 54
-    },
-    "6953094293": {
-      "id": 6953094293,
-      "username": "Agnes1712",
-      "firstName": "Fiqah",
+    "7661802183": {
+      "id": 7661802183,
+      "username": "Roopppi",
+      "firstName": "Roopi",
       "lastName": null,
-      "messages": 5,
-      "reactions": 0,
-      "score": 10
-    },
-    "6046999198": {
-      "id": 6046999198,
-      "username": "Riswwan",
-      "firstName": "@Riswan",
-      "lastName": null,
-      "messages": 3,
-      "reactions": 0,
-      "score": 6
-    },
-    "7330797950": {
-      "id": 7330797950,
-      "username": "Hari_pornomo",
-      "firstName": "Kotaro 👁️",
-      "lastName": "Minami",
-      "messages": 7,
-      "reactions": 0,
-      "score": 14
-    },
-    "7342944272": {
-      "id": 7342944272,
-      "username": "Ton_spacce",
-      "firstName": "Ansor👑",
-      "lastName": null,
-      "messages": 4,
-      "reactions": 0,
-      "score": 8
-    },
-    "7217581703": {
-      "id": 7217581703,
-      "username": "ahongsigma",
-      "firstName": "ahong #pixelAFK #HOODZ",
-      "lastName": null,
-      "messages": 14,
-      "reactions": 0,
-      "score": 28
-    },
-    "6642380056": {
-      "id": 6642380056,
-      "username": null,
-      "firstName": "Shandy",
-      "lastName": "GramMiner",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "8028556373": {
-      "id": 8028556373,
-      "username": "Hanuunal",
-      "firstName": "Flying",
-      "lastName": "'S",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "5978663615": {
-      "id": 5978663615,
-      "username": "Shirou01",
-      "firstName": "Shiro",
-      "lastName": "#TelomonBot",
-      "messages": 14,
-      "reactions": 0,
-      "score": 28
-    },
-    "8231841888": {
-      "id": 8231841888,
-      "username": null,
-      "firstName": "Satelit",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7485778121": {
-      "id": 7485778121,
-      "username": "GitaOrexn",
-      "firstName": "giiiiiiiiiiiiitttttt",
-      "lastName": "Gita 💰XWorld",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7398726478": {
-      "id": 7398726478,
-      "username": null,
-      "firstName": "Agis",
-      "lastName": "Tambunan",
-      "messages": 11,
-      "reactions": 0,
-      "score": 22
-    },
-    "8368832872": {
-      "id": 8368832872,
-      "username": "vvhawzhsh",
-      "firstName": "ldya",
-      "lastName": "rahmi",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "5632214690": {
-      "id": 5632214690,
-      "username": "Budiarisno",
-      "firstName": "Budi",
-      "lastName": "Arisno",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7140820314": {
-      "id": 7140820314,
-      "username": "Nandasyh779",
-      "firstName": "T",
-      "lastName": "E",
-      "messages": 3,
-      "reactions": 0,
-      "score": 6
-    },
-    "6774650380": {
-      "id": 6774650380,
-      "username": "Aguslukman17",
-      "firstName": "Lukman88👁️",
-      "lastName": "Store",
       "messages": 1,
       "reactions": 0,
       "score": 2
@@ -223,39 +43,12 @@
       "username": "Bonbon1682",
       "firstName": "Ridho Yudhitiawan🇲🇨",
       "lastName": "Putra@monsterland_bot🌱SEED🐈‍⬛🏎🍅♥️🐾✌️Yescoiner💲BLM🐣 KittyMint",
-      "messages": 12,
-      "reactions": 0,
-      "score": 24
-    },
-    "8968183343": {
-      "id": 8968183343,
-      "username": null,
-      "firstName": "👽🔴⚫",
-      "lastName": null,
-      "messages": 6,
-      "reactions": 0,
-      "score": 12
-    },
-    "8102695659": {
-      "id": 8102695659,
-      "username": "wowokingsawit",
-      "firstName": "Prabowo",
-      "lastName": "Subianto@OilVoyageBot",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "8014790966": {
-      "id": 8014790966,
-      "username": "Mas_irul",
-      "firstName": "Mas",
-      "lastName": "i",
       "messages": 1,
       "reactions": 0,
       "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-11-29T12:38:58.705Z",
+  "updatedAt": "2026-11-29T20:56:01.303Z",
   "chatId": -1002232474263
 }
