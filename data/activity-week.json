@@ -232,12 +232,21 @@
       "username": null,
       "firstName": "👽🔴⚫",
       "lastName": null,
-      "messages": 4,
+      "messages": 6,
       "reactions": 0,
-      "score": 8
+      "score": 12
+    },
+    "8102695659": {
+      "id": 8102695659,
+      "username": "wowokingsawit",
+      "firstName": "Prabowo",
+      "lastName": "Subianto@OilVoyageBot",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-11-28T22:58:27.125Z",
+  "updatedAt": "2026-11-29T03:39:41.536Z",
   "chatId": -1002232474263
 }
