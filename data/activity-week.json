@@ -7,9 +7,9 @@
       "username": "Anargyadigitizer",
       "firstName": "Gde Mahandika Surya Anarga",
       "lastName": null,
-      "messages": 15,
+      "messages": 16,
       "reactions": 0,
-      "score": 30
+      "score": 32
     },
     "652192072": {
       "id": 652192072,
@@ -34,9 +34,9 @@
       "username": "Andrehalim77",
       "firstName": "Budi",
       "lastName": "Santoso PIXLANDS",
-      "messages": 9,
+      "messages": 10,
       "reactions": 0,
-      "score": 18
+      "score": 20
     },
     "7661802183": {
       "id": 7661802183,
@@ -106,9 +106,9 @@
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 6,
+      "messages": 7,
       "reactions": 0,
-      "score": 12
+      "score": 14
     },
     "7342944272": {
       "id": 7342944272,
@@ -151,9 +151,9 @@
       "username": "Shirou01",
       "firstName": "Shiro",
       "lastName": "#TelomonBot",
-      "messages": 13,
+      "messages": 14,
       "reactions": 0,
-      "score": 26
+      "score": 28
     },
     "8231841888": {
       "id": 8231841888,
@@ -247,6 +247,6 @@
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-11-29T03:39:41.536Z",
+  "updatedAt": "2026-11-29T08:14:41.000Z",
   "chatId": -1002232474263
 }
