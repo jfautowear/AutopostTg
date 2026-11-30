@@ -2,6 +2,15 @@
   "weekKey": "2026-W49",
   "chatRef": "@caricuanhp",
   "users": {
+    "577408689": {
+      "id": 577408689,
+      "username": "Anargyadigitizer",
+      "firstName": "Gde Mahandika Surya Anarga",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
     "8014790966": {
       "id": 8014790966,
       "username": "Mas_irul",
@@ -46,9 +55,27 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "6953094293": {
+      "id": 6953094293,
+      "username": "Agnes1712",
+      "firstName": "Fiqah",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
+    "7330797950": {
+      "id": 7330797950,
+      "username": "Hari_pornomo",
+      "firstName": "Kotaro 👁️",
+      "lastName": "Minami",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-11-29T20:56:01.303Z",
+  "updatedAt": "2026-11-30T02:34:48.625Z",
   "chatId": -1002232474263
 }
