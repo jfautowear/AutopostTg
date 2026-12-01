@@ -7,6 +7,15 @@
       "username": "Anargyadigitizer",
       "firstName": "Gde Mahandika Surya Anarga",
       "lastName": null,
+      "messages": 2,
+      "reactions": 0,
+      "score": 4
+    },
+    "1129802030": {
+      "id": 1129802030,
+      "username": "hazura0",
+      "firstName": "Miu",
+      "lastName": null,
       "messages": 1,
       "reactions": 0,
       "score": 2
@@ -34,18 +43,18 @@
       "username": null,
       "firstName": "Denys",
       "lastName": "Cydo",
-      "messages": 2,
+      "messages": 3,
       "reactions": 0,
-      "score": 4
+      "score": 6
     },
     "7661802183": {
       "id": 7661802183,
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 3,
+      "messages": 5,
       "reactions": 0,
-      "score": 6
+      "score": 10
     },
     "6117005832": {
       "id": 6117005832,
@@ -109,9 +118,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "6647545220": {
+      "id": 6647545220,
+      "username": "Jfautowear",
+      "firstName": "Bold",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-12-01T03:22:55.883Z",
+  "updatedAt": "2026-12-01T16:57:26.765Z",
   "chatId": -1002232474263
 }
