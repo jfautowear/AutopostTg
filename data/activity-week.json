@@ -52,9 +52,9 @@
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 5,
+      "messages": 6,
       "reactions": 0,
-      "score": 10
+      "score": 12
     },
     "6117005832": {
       "id": 6117005832,
@@ -127,9 +127,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "7434001366": {
+      "id": 7434001366,
+      "username": "Zz3b0",
+      "firstName": "Lathif lathifh",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-12-01T16:57:26.765Z",
+  "updatedAt": "2026-12-01T19:58:29.050Z",
   "chatId": -1002232474263
 }
