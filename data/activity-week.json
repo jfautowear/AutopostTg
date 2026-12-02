@@ -7,9 +7,9 @@
       "username": "Anargyadigitizer",
       "firstName": "Gde Mahandika Surya Anarga",
       "lastName": null,
-      "messages": 2,
+      "messages": 3,
       "reactions": 0,
-      "score": 4
+      "score": 6
     },
     "1129802030": {
       "id": 1129802030,
@@ -70,18 +70,18 @@
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 2,
+      "messages": 3,
       "reactions": 0,
-      "score": 4
+      "score": 6
     },
     "7330797950": {
       "id": 7330797950,
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 2,
+      "messages": 3,
       "reactions": 0,
-      "score": 4
+      "score": 6
     },
     "7637259037": {
       "id": 7637259037,
@@ -133,12 +133,21 @@
       "username": "Zz3b0",
       "firstName": "Lathif lathifh",
       "lastName": null,
+      "messages": 2,
+      "reactions": 0,
+      "score": 4
+    },
+    "8767373903": {
+      "id": 8767373903,
+      "username": "TIANDBO",
+      "firstName": "TIBO",
+      "lastName": null,
       "messages": 1,
       "reactions": 0,
       "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-12-01T19:58:29.050Z",
+  "updatedAt": "2026-12-02T16:02:03.563Z",
   "chatId": -1002232474263
 }
