@@ -43,18 +43,18 @@
       "username": null,
       "firstName": "Denys",
       "lastName": "Cydo",
-      "messages": 7,
+      "messages": 8,
       "reactions": 0,
-      "score": 14
+      "score": 16
     },
     "7661802183": {
       "id": 7661802183,
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 7,
+      "messages": 8,
       "reactions": 0,
-      "score": 14
+      "score": 16
     },
     "6117005832": {
       "id": 6117005832,
@@ -148,6 +148,6 @@
     }
   },
   "lastPostedWeekKey": "2026-W48",
-  "updatedAt": "2026-12-03T15:24:26.134Z",
+  "updatedAt": "2026-12-03T18:05:33.646Z",
   "chatId": -1002232474263
 }
