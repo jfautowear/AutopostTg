@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-02-13:00",
-  "lastPostedAt": "2026-12-02T08:49:44.934Z",
+  "lastPostedSlot": "2026-12-03-13:00",
+  "lastPostedAt": "2026-12-03T11:20:50.732Z",
   "recentContent": [
+    {
+      "key": "referral:grass:otomatis_gratis:2026-12-03",
+      "at": "2026-12-03T11:20:50.731Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1470,
+      "projectId": "grass"
+    },
     {
       "key": "referral:grass:bagi_internet:2026-12-02",
       "at": "2026-12-02T08:49:44.933Z",
@@ -11,14 +19,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1466,
       "projectId": "grass"
-    },
-    {
-      "key": "referral:okx_bot:bot_otomatis:2026-12-01",
-      "at": "2026-12-01T10:43:25.019Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1463,
-      "projectId": "okx_bot"
     }
   ],
   "recentNewsUrls": [
@@ -26,34 +26,34 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "slots": [
       {
         "time": "09:00",
         "kind": "referral",
-        "projectId": "chainers",
-        "angle": "bukti_withdraw",
-        "variant": 63945,
-        "copyStyleId": "A",
-        "copyStyleName": "Gaya A (Storytelling / Relatable)"
+        "projectId": "beincom",
+        "angle": "komunitas",
+        "variant": 88863,
+        "copyStyleId": "D",
+        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
         "time": "13:00",
         "kind": "referral",
         "projectId": "grass",
-        "angle": "bagi_internet",
-        "variant": 1062,
-        "copyStyleId": "C",
-        "copyStyleName": "Gaya C (Update / Social Proof)"
+        "angle": "otomatis_gratis",
+        "variant": 87411,
+        "copyStyleId": "B",
+        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
       },
       {
         "time": "19:00",
         "kind": "referral",
-        "projectId": "okx_bot",
-        "angle": "fitur_okx",
-        "variant": 9618,
-        "copyStyleId": "D",
-        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
+        "projectId": "chainers",
+        "angle": "bukti_withdraw",
+        "variant": 33125,
+        "copyStyleId": "A",
+        "copyStyleName": "Gaya A (Storytelling / Relatable)"
       },
       {
         "time": "21:00",
@@ -61,6 +61,6 @@
         "cryptoCategory": "spot"
       }
     ],
-    "createdAt": "2026-12-02T08:49:42.100Z"
+    "createdAt": "2026-12-03T11:20:47.322Z"
   }
 }
