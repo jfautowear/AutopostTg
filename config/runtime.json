@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-04-13:00",
-  "lastPostedAt": "2026-12-04T07:48:26.294Z",
+  "lastPostedSlot": "2026-12-04-21:00",
+  "lastPostedAt": "2026-12-04T16:53:49.278Z",
   "recentContent": [
+    {
+      "key": "referral:honeygain:passive_bandwidth:2026-12-04",
+      "at": "2026-12-04T16:53:49.277Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1473,
+      "projectId": "honeygain"
+    },
     {
       "key": "referral:beincom:join_sekarang:2026-12-04",
       "at": "2026-12-04T07:48:26.294Z",
