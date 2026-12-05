@@ -52,18 +52,18 @@
       "username": null,
       "firstName": "Denys",
       "lastName": "Cydo",
-      "messages": 8,
+      "messages": 9,
       "reactions": 0,
-      "score": 16
+      "score": 18
     },
     "7661802183": {
       "id": 7661802183,
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 10,
+      "messages": 14,
       "reactions": 0,
-      "score": 20
+      "score": 28
     },
     "6117005832": {
       "id": 6117005832,
@@ -79,18 +79,18 @@
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 6,
+      "messages": 7,
       "reactions": 0,
-      "score": 12
+      "score": 14
     },
     "7330797950": {
       "id": 7330797950,
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 6,
+      "messages": 7,
       "reactions": 0,
-      "score": 12
+      "score": 14
     },
     "7637259037": {
       "id": 7637259037,
@@ -172,9 +172,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "5978663615": {
+      "id": 5978663615,
+      "username": "Shirou01",
+      "firstName": "Shiro",
+      "lastName": "#TelomonBot",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-05T09:14:08.137Z",
+  "updatedAt": "2026-12-05T18:11:10.810Z",
   "chatId": -1002232474263
 }
