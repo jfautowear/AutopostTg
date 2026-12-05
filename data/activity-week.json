@@ -79,18 +79,18 @@
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 5,
+      "messages": 6,
       "reactions": 0,
-      "score": 10
+      "score": 12
     },
     "7330797950": {
       "id": 7330797950,
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 5,
+      "messages": 6,
       "reactions": 0,
-      "score": 10
+      "score": 12
     },
     "7637259037": {
       "id": 7637259037,
@@ -151,9 +151,9 @@
       "username": "TIANDBO",
       "firstName": "TIBO",
       "lastName": null,
-      "messages": 3,
+      "messages": 4,
       "reactions": 0,
-      "score": 6
+      "score": 8
     },
     "9260553265": {
       "id": 9260553265,
@@ -166,6 +166,6 @@
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-04T21:17:23.743Z",
+  "updatedAt": "2026-12-05T01:14:49.689Z",
   "chatId": -1002232474263
 }
