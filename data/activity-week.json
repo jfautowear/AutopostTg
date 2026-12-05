@@ -7,9 +7,9 @@
       "username": "Anargyadigitizer",
       "firstName": "Gde Mahandika Surya Anarga",
       "lastName": null,
-      "messages": 6,
+      "messages": 7,
       "reactions": 0,
-      "score": 12
+      "score": 14
     },
     "795586531": {
       "id": 795586531,
@@ -61,9 +61,9 @@
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 9,
+      "messages": 10,
       "reactions": 0,
-      "score": 18
+      "score": 20
     },
     "6117005832": {
       "id": 6117005832,
@@ -95,11 +95,11 @@
     "7637259037": {
       "id": 7637259037,
       "username": null,
-      "firstName": "wxyz",
-      "lastName": "Dictator AI",
-      "messages": 1,
+      "firstName": "⏳MY AGE APP @Victors_Company_bot",
+      "lastName": "@WoolyOgBot",
+      "messages": 2,
       "reactions": 0,
-      "score": 2
+      "score": 4
     },
     "8028556373": {
       "id": 8028556373,
@@ -163,9 +163,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "7332328699": {
+      "id": 7332328699,
+      "username": null,
+      "firstName": "Faisal",
+      "lastName": "Alwani",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-05T01:14:49.689Z",
+  "updatedAt": "2026-12-05T09:14:08.137Z",
   "chatId": -1002232474263
 }
