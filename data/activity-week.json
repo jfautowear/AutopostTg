@@ -52,18 +52,18 @@
       "username": null,
       "firstName": "Denys",
       "lastName": "Cydo",
-      "messages": 12,
+      "messages": 14,
       "reactions": 0,
-      "score": 24
+      "score": 28
     },
     "7661802183": {
       "id": 7661802183,
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 14,
+      "messages": 15,
       "reactions": 0,
-      "score": 28
+      "score": 30
     },
     "6117005832": {
       "id": 6117005832,
@@ -88,9 +88,9 @@
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 7,
+      "messages": 8,
       "reactions": 0,
-      "score": 14
+      "score": 16
     },
     "7637259037": {
       "id": 7637259037,
@@ -181,9 +181,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "7704701141": {
+      "id": 7704701141,
+      "username": "ajiajot",
+      "firstName": "Jhon_starlex",
+      "lastName": "$PERIA",
+      "messages": 3,
+      "reactions": 0,
+      "score": 6
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-06T07:50:08.473Z",
+  "updatedAt": "2026-12-06T16:42:19.484Z",
   "chatId": -1002232474263
 }
