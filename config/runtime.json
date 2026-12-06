@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-06-13:00",
-  "lastPostedAt": "2026-12-06T07:16:43.455Z",
+  "lastPostedSlot": "2026-12-06-21:00",
+  "lastPostedAt": "2026-12-06T16:59:27.519Z",
   "recentContent": [
+    {
+      "key": "referral:chainers:bukti_withdraw:2026-12-06",
+      "at": "2026-12-06T16:59:27.518Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1478,
+      "projectId": "chainers"
+    },
     {
       "key": "referral:okx_bot:grid_dca:2026-12-06",
       "at": "2026-12-06T07:16:43.454Z",
