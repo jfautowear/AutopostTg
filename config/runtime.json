@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-06-21:00",
-  "lastPostedAt": "2026-12-06T16:59:27.519Z",
+  "lastPostedSlot": "2026-12-07-13:00",
+  "lastPostedAt": "2026-12-07T07:51:56.628Z",
   "recentContent": [
+    {
+      "key": "referral:grass:otomatis_gratis:2026-12-07",
+      "at": "2026-12-07T07:51:56.628Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1481,
+      "projectId": "grass"
+    },
     {
       "key": "referral:chainers:bukti_withdraw:2026-12-06",
       "at": "2026-12-06T16:59:27.518Z",
@@ -26,41 +34,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "slots": [
       {
         "time": "09:00",
         "kind": "referral",
         "projectId": "beincom",
         "angle": "airdrop_klaim",
-        "variant": 63273,
-        "copyStyleId": "D",
-        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
+        "variant": 22634,
+        "copyStyleId": "E",
+        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       },
       {
         "time": "13:00",
         "kind": "referral",
-        "projectId": "okx_bot",
-        "angle": "grid_dca",
-        "variant": 92911,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+        "projectId": "grass",
+        "angle": "otomatis_gratis",
+        "variant": 86854,
+        "copyStyleId": "E",
+        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       },
       {
         "time": "19:00",
-        "kind": "crypto",
-        "cryptoCategory": "spot"
+        "kind": "referral",
+        "projectId": "chainers",
+        "angle": "withdraw_pol_bnb",
+        "variant": 44046,
+        "copyStyleId": "B",
+        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
       },
       {
         "time": "21:00",
-        "kind": "referral",
-        "projectId": "chainers",
-        "angle": "bukti_withdraw",
-        "variant": 26441,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+        "kind": "crypto",
+        "cryptoCategory": "topcoin"
       }
     ],
-    "createdAt": "2026-12-06T07:16:40.399Z"
+    "createdAt": "2026-12-07T07:51:53.019Z"
   }
 }
