@@ -2,6 +2,15 @@
   "weekKey": "2026-W50",
   "chatRef": "@caricuanhp",
   "users": {
+    "577408689": {
+      "id": 577408689,
+      "username": "Anargyadigitizer",
+      "firstName": "Gde Mahandika Surya Anarga",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
     "6953094293": {
       "id": 6953094293,
       "username": "Agnes1712",
@@ -19,9 +28,27 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "7661802183": {
+      "id": 7661802183,
+      "username": "Roopppi",
+      "firstName": "Roopi",
+      "lastName": null,
+      "messages": 5,
+      "reactions": 0,
+      "score": 10
+    },
+    "8447065352": {
+      "id": 8447065352,
+      "username": null,
+      "firstName": "Denys",
+      "lastName": "Cydo",
+      "messages": 12,
+      "reactions": 0,
+      "score": 24
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-07T04:09:35.220Z",
+  "updatedAt": "2026-12-07T15:24:29.484Z",
   "chatId": -1002232474263
 }
