@@ -16,39 +16,57 @@
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 1,
+      "messages": 2,
       "reactions": 0,
-      "score": 2
+      "score": 4
     },
     "7330797950": {
       "id": 7330797950,
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 1,
+      "messages": 2,
       "reactions": 0,
-      "score": 2
+      "score": 4
     },
     "7661802183": {
       "id": 7661802183,
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 5,
+      "messages": 18,
       "reactions": 0,
-      "score": 10
+      "score": 36
     },
     "8447065352": {
       "id": 8447065352,
       "username": null,
       "firstName": "Denys",
       "lastName": "Cydo",
-      "messages": 12,
+      "messages": 27,
       "reactions": 0,
-      "score": 24
+      "score": 54
+    },
+    "8767373903": {
+      "id": 8767373903,
+      "username": "TIANDBO",
+      "firstName": "TIBO",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
+    "7398726478": {
+      "id": 7398726478,
+      "username": null,
+      "firstName": "Agis",
+      "lastName": "Tambunan",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-07T15:24:29.484Z",
+  "updatedAt": "2026-12-08T02:42:19.190Z",
   "chatId": -1002232474263
 }
