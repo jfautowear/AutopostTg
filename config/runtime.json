@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-07-13:00",
-  "lastPostedAt": "2026-12-07T07:51:56.628Z",
+  "lastPostedSlot": "2026-12-08-13:00",
+  "lastPostedAt": "2026-12-08T07:35:34.940Z",
   "recentContent": [
+    {
+      "key": "topcoin:2026-12-08:b2",
+      "at": "2026-12-08T07:35:34.939Z",
+      "category": "topcoin",
+      "chatId": "@jfnetworknet",
+      "messageId": 1483,
+      "projectId": null
+    },
     {
       "key": "referral:grass:otomatis_gratis:2026-12-07",
       "at": "2026-12-07T07:51:56.628Z",
@@ -11,22 +19,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1481,
       "projectId": "grass"
-    },
-    {
-      "key": "referral:chainers:bukti_withdraw:2026-12-06",
-      "at": "2026-12-06T16:59:27.518Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1478,
-      "projectId": "chainers"
-    },
-    {
-      "key": "referral:okx_bot:grid_dca:2026-12-06",
-      "at": "2026-12-06T07:16:43.454Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1476,
-      "projectId": "okx_bot"
     }
   ],
   "recentNewsUrls": [
@@ -34,41 +26,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "slots": [
       {
         "time": "09:00",
         "kind": "referral",
-        "projectId": "beincom",
-        "angle": "airdrop_klaim",
-        "variant": 22634,
-        "copyStyleId": "E",
-        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
+        "projectId": "honeygain",
+        "angle": "tinggal_jalan",
+        "variant": 46343,
+        "copyStyleId": "D",
+        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
         "time": "13:00",
-        "kind": "referral",
-        "projectId": "grass",
-        "angle": "otomatis_gratis",
-        "variant": 86854,
-        "copyStyleId": "E",
-        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
+        "kind": "crypto",
+        "cryptoCategory": "topcoin"
       },
       {
         "time": "19:00",
         "kind": "referral",
-        "projectId": "chainers",
-        "angle": "withdraw_pol_bnb",
-        "variant": 44046,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+        "projectId": "grass",
+        "angle": "airdrop_cuan",
+        "variant": 12735,
+        "copyStyleId": "A",
+        "copyStyleName": "Gaya A (Storytelling / Relatable)"
       },
       {
         "time": "21:00",
-        "kind": "crypto",
-        "cryptoCategory": "topcoin"
+        "kind": "referral",
+        "projectId": "beincom",
+        "angle": "airdrop_klaim",
+        "variant": 30052,
+        "copyStyleId": "C",
+        "copyStyleName": "Gaya C (Update / Social Proof)"
       }
     ],
-    "createdAt": "2026-12-07T07:51:53.019Z"
+    "createdAt": "2026-12-08T07:35:25.626Z"
   }
 }
