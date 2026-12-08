@@ -7,6 +7,15 @@
       "username": "Anargyadigitizer",
       "firstName": "Gde Mahandika Surya Anarga",
       "lastName": null,
+      "messages": 2,
+      "reactions": 0,
+      "score": 4
+    },
+    "1129802030": {
+      "id": 1129802030,
+      "username": "hazura0",
+      "firstName": "Miu",
+      "lastName": null,
       "messages": 1,
       "reactions": 0,
       "score": 2
@@ -34,9 +43,9 @@
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 18,
+      "messages": 20,
       "reactions": 0,
-      "score": 36
+      "score": 40
     },
     "8447065352": {
       "id": 8447065352,
@@ -64,9 +73,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "8028556373": {
+      "id": 8028556373,
+      "username": "Hanuunal",
+      "firstName": "Flying",
+      "lastName": "'S",
+      "messages": 3,
+      "reactions": 0,
+      "score": 6
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-08T02:42:19.190Z",
+  "updatedAt": "2026-12-08T15:54:47.883Z",
   "chatId": -1002232474263
 }
