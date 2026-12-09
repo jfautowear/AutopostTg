@@ -7,9 +7,9 @@
       "username": "Anargyadigitizer",
       "firstName": "Gde Mahandika Surya Anarga",
       "lastName": null,
-      "messages": 2,
+      "messages": 4,
       "reactions": 0,
-      "score": 4
+      "score": 8
     },
     "1129802030": {
       "id": 1129802030,
@@ -82,9 +82,27 @@
       "messages": 3,
       "reactions": 0,
       "score": 6
+    },
+    "8975933811": {
+      "id": 8975933811,
+      "username": null,
+      "firstName": "PEMBURU CUAN",
+      "lastName": null,
+      "messages": 6,
+      "reactions": 0,
+      "score": 12
+    },
+    "5978663615": {
+      "id": 5978663615,
+      "username": "Shirou01",
+      "firstName": "Shiro",
+      "lastName": "#TelomonBot",
+      "messages": 3,
+      "reactions": 0,
+      "score": 6
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-09T01:44:13.237Z",
+  "updatedAt": "2026-12-09T12:16:42.914Z",
   "chatId": -1002232474263
 }
