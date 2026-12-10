@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-09-09:00",
-  "lastPostedAt": "2026-12-09T05:34:56.235Z",
+  "lastPostedSlot": "2026-12-10-13:00",
+  "lastPostedAt": "2026-12-10T09:25:04.918Z",
   "recentContent": [
+    {
+      "key": "referral:beincom:komunitas:2026-12-10",
+      "at": "2026-12-10T09:25:04.918Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1488,
+      "projectId": "beincom"
+    },
     {
       "key": "referral:honeygain:cair_ke_crypto:2026-12-09",
       "at": "2026-12-09T05:34:56.234Z",
@@ -18,41 +26,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "slots": [
       {
         "time": "09:00",
-        "kind": "referral",
-        "projectId": "honeygain",
-        "angle": "cair_ke_crypto",
-        "variant": 77491,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+        "kind": "crypto",
+        "cryptoCategory": "spot"
       },
       {
         "time": "13:00",
         "kind": "referral",
-        "projectId": "chainers",
-        "angle": "withdraw_pol_bnb",
-        "variant": 11644,
-        "copyStyleId": "E",
-        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
+        "projectId": "beincom",
+        "angle": "komunitas",
+        "variant": 8133,
+        "copyStyleId": "D",
+        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
         "time": "19:00",
         "kind": "referral",
-        "projectId": "grass",
-        "angle": "bagi_internet",
-        "variant": 10016,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+        "projectId": "okx_bot",
+        "angle": "fitur_okx",
+        "variant": 44058,
+        "copyStyleId": "D",
+        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
         "time": "21:00",
-        "kind": "crypto",
-        "cryptoCategory": "spot"
+        "kind": "referral",
+        "projectId": "honeygain",
+        "angle": "passive_bandwidth",
+        "variant": 94440,
+        "copyStyleId": "A",
+        "copyStyleName": "Gaya A (Storytelling / Relatable)"
       }
     ],
-    "createdAt": "2026-12-09T05:34:48.512Z"
+    "createdAt": "2026-12-10T09:25:00.994Z"
   }
 }
