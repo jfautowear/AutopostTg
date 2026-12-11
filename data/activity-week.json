@@ -25,18 +25,18 @@
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 4,
+      "messages": 5,
       "reactions": 0,
-      "score": 8
+      "score": 10
     },
     "7330797950": {
       "id": 7330797950,
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 5,
+      "messages": 6,
       "reactions": 0,
-      "score": 10
+      "score": 12
     },
     "7661802183": {
       "id": 7661802183,
@@ -85,12 +85,12 @@
     },
     "8975933811": {
       "id": 8975933811,
-      "username": null,
+      "username": "pemburucuan250492",
       "firstName": "PEMBURU CUAN",
       "lastName": null,
-      "messages": 6,
+      "messages": 7,
       "reactions": 0,
-      "score": 12
+      "score": 14
     },
     "5978663615": {
       "id": 5978663615,
@@ -118,9 +118,18 @@
       "messages": 2,
       "reactions": 0,
       "score": 4
+    },
+    "5826653300": {
+      "id": 5826653300,
+      "username": "PointBlank4",
+      "firstName": "Savior",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-10T14:59:01.384Z",
+  "updatedAt": "2026-12-11T06:17:34.020Z",
   "chatId": -1002232474263
 }
