@@ -97,9 +97,9 @@
       "username": "Shirou01",
       "firstName": "Shiro",
       "lastName": "#TelomonBot",
-      "messages": 3,
+      "messages": 4,
       "reactions": 0,
-      "score": 6
+      "score": 8
     },
     "5720115852": {
       "id": 5720115852,
@@ -130,6 +130,6 @@
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-11T10:31:58.944Z",
+  "updatedAt": "2026-12-11T16:00:13.890Z",
   "chatId": -1002232474263
 }
