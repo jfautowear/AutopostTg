@@ -43,18 +43,18 @@
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 22,
+      "messages": 23,
       "reactions": 0,
-      "score": 44
+      "score": 46
     },
     "8447065352": {
       "id": 8447065352,
       "username": null,
       "firstName": "Denys",
       "lastName": "Cydo",
-      "messages": 27,
+      "messages": 29,
       "reactions": 0,
-      "score": 54
+      "score": 58
     },
     "8767373903": {
       "id": 8767373903,
@@ -130,6 +130,6 @@
     }
   },
   "lastPostedWeekKey": "2026-W49",
-  "updatedAt": "2026-12-11T06:17:34.020Z",
+  "updatedAt": "2026-12-11T10:31:58.944Z",
   "chatId": -1002232474263
 }
