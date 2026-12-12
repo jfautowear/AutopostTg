@@ -34,18 +34,18 @@
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 7,
+      "messages": 8,
       "reactions": 0,
-      "score": 14
+      "score": 16
     },
     "7661802183": {
       "id": 7661802183,
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 23,
+      "messages": 24,
       "reactions": 0,
-      "score": 46
+      "score": 48
     },
     "8447065352": {
       "id": 8447065352,
@@ -136,9 +136,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "7062789343": {
+      "id": 7062789343,
+      "username": "Kymtzy",
+      "firstName": "Kym Tzy",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W50",
-  "updatedAt": "2026-12-12T06:15:59.706Z",
+  "updatedAt": "2026-12-12T15:17:26.262Z",
   "chatId": -1002232474263
 }
