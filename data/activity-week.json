@@ -1,162 +1,27 @@
 {
-  "weekKey": "2026-W50",
+  "weekKey": "2026-W51",
   "chatRef": "@caricuanhp",
   "users": {
-    "577408689": {
-      "id": 577408689,
-      "username": "Anargyadigitizer",
-      "firstName": "Gde Mahandika Surya Anarga",
-      "lastName": null,
-      "messages": 8,
-      "reactions": 0,
-      "score": 16
-    },
-    "1129802030": {
-      "id": 1129802030,
-      "username": "hazura0",
-      "firstName": "Miu",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
     "6953094293": {
       "id": 6953094293,
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 6,
+      "messages": 1,
       "reactions": 0,
-      "score": 12
+      "score": 2
     },
-    "7330797950": {
-      "id": 7330797950,
-      "username": "Hari_pornomo",
-      "firstName": "Kotaro 👁️",
-      "lastName": "Minami",
-      "messages": 9,
-      "reactions": 0,
-      "score": 18
-    },
-    "7661802183": {
-      "id": 7661802183,
-      "username": "Roopppi",
-      "firstName": "Roopi",
-      "lastName": null,
-      "messages": 24,
-      "reactions": 0,
-      "score": 48
-    },
-    "8447065352": {
-      "id": 8447065352,
+    "8216934979": {
+      "id": 8216934979,
       "username": null,
-      "firstName": "Denys",
-      "lastName": "Cydo",
-      "messages": 29,
-      "reactions": 0,
-      "score": 58
-    },
-    "8767373903": {
-      "id": 8767373903,
-      "username": "TIANDBO",
-      "firstName": "TIBO",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7398726478": {
-      "id": 7398726478,
-      "username": null,
-      "firstName": "Agis",
-      "lastName": "Tambunan",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "8028556373": {
-      "id": 8028556373,
-      "username": "Hanuunal",
-      "firstName": "Flying",
-      "lastName": "'S",
-      "messages": 4,
-      "reactions": 0,
-      "score": 8
-    },
-    "8975933811": {
-      "id": 8975933811,
-      "username": "pemburucuan250492",
-      "firstName": "PEMBURU CUAN",
-      "lastName": null,
-      "messages": 7,
-      "reactions": 0,
-      "score": 14
-    },
-    "5978663615": {
-      "id": 5978663615,
-      "username": "Shirou01",
-      "firstName": "Shiro",
-      "lastName": "#TelomonBot",
-      "messages": 5,
-      "reactions": 0,
-      "score": 10
-    },
-    "5720115852": {
-      "id": 5720115852,
-      "username": "Camvuez",
-      "firstName": "L",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "9290198620": {
-      "id": 9290198620,
-      "username": null,
-      "firstName": "mmd",
-      "lastName": "wira",
-      "messages": 3,
-      "reactions": 0,
-      "score": 6
-    },
-    "5826653300": {
-      "id": 5826653300,
-      "username": "PointBlank4",
-      "firstName": "Savior",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7053214783": {
-      "id": 7053214783,
-      "username": "T290303",
-      "firstName": "Anakk",
-      "lastName": "Baik-baik☺",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7062789343": {
-      "id": 7062789343,
-      "username": "Kymtzy",
-      "firstName": "Kym Tzy",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "6974624435": {
-      "id": 6974624435,
-      "username": "Irmanq98",
-      "firstName": "Irman.Q",
-      "lastName": null,
+      "firstName": "Farizy",
+      "lastName": "Moh Nor",
       "messages": 1,
       "reactions": 0,
       "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W50",
-  "updatedAt": "2026-12-13T14:04:14.518Z",
+  "updatedAt": "2026-12-13T23:39:28.903Z",
   "chatId": -1002232474263
 }
