@@ -115,9 +115,9 @@
       "username": null,
       "firstName": "mmd",
       "lastName": "wira",
-      "messages": 2,
+      "messages": 3,
       "reactions": 0,
-      "score": 4
+      "score": 6
     },
     "5826653300": {
       "id": 5826653300,
@@ -145,9 +145,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "6974624435": {
+      "id": 6974624435,
+      "username": "Irmanq98",
+      "firstName": "Irman.Q",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W50",
-  "updatedAt": "2026-12-13T07:56:11.335Z",
+  "updatedAt": "2026-12-13T14:04:14.518Z",
   "chatId": -1002232474263
 }
