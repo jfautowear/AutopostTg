@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-13-09:00",
-  "lastPostedAt": "2026-12-13T02:45:44.411Z",
+  "lastPostedSlot": "2026-12-14-13:00",
+  "lastPostedAt": "2026-12-14T07:42:10.963Z",
   "recentContent": [
+    {
+      "key": "referral:okx_bot:bot_otomatis:2026-12-14",
+      "at": "2026-12-14T07:42:10.963Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1497,
+      "projectId": "okx_bot"
+    },
     {
       "key": "referral:beincom:join_sekarang:2026-12-13",
       "at": "2026-12-13T02:45:44.411Z",
@@ -11,14 +19,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1496,
       "projectId": "beincom"
-    },
-    {
-      "key": "referral:chainers:urus_kebun:2026-12-12",
-      "at": "2026-12-12T10:58:50.431Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1494,
-      "projectId": "chainers"
     }
   ],
   "recentNewsUrls": [
@@ -26,41 +26,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "slots": [
       {
         "time": "09:00",
         "kind": "referral",
-        "projectId": "beincom",
-        "angle": "join_sekarang",
-        "variant": 2881,
+        "projectId": "grass",
+        "angle": "saldo_usdc_sol",
+        "variant": 38486,
         "copyStyleId": "B",
         "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
       },
       {
         "time": "13:00",
-        "kind": "crypto",
-        "cryptoCategory": "topcoin"
+        "kind": "referral",
+        "projectId": "okx_bot",
+        "angle": "bot_otomatis",
+        "variant": 39617,
+        "copyStyleId": "C",
+        "copyStyleName": "Gaya C (Update / Social Proof)"
       },
       {
         "time": "19:00",
         "kind": "referral",
         "projectId": "chainers",
-        "angle": "main_gratis",
-        "variant": 12940,
-        "copyStyleId": "A",
-        "copyStyleName": "Gaya A (Storytelling / Relatable)"
+        "angle": "bukti_withdraw",
+        "variant": 20519,
+        "copyStyleId": "E",
+        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       },
       {
         "time": "21:00",
-        "kind": "referral",
-        "projectId": "okx_bot",
-        "angle": "grid_dca",
-        "variant": 93633,
-        "copyStyleId": "D",
-        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
+        "kind": "crypto",
+        "cryptoCategory": "topcoin"
       }
     ],
-    "createdAt": "2026-12-13T02:45:35.233Z"
+    "createdAt": "2026-12-14T07:42:05.512Z"
   }
 }
