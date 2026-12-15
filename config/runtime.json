@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-14-13:00",
-  "lastPostedAt": "2026-12-14T07:42:10.963Z",
+  "lastPostedSlot": "2026-12-15-09:00",
+  "lastPostedAt": "2026-12-15T04:57:05.188Z",
   "recentContent": [
+    {
+      "key": "topcoin:2026-12-15:b1",
+      "at": "2026-12-15T04:57:05.188Z",
+      "category": "topcoin",
+      "chatId": "@jfnetworknet",
+      "messageId": 1499,
+      "projectId": null
+    },
     {
       "key": "referral:okx_bot:bot_otomatis:2026-12-14",
       "at": "2026-12-14T07:42:10.963Z",
@@ -11,14 +19,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1497,
       "projectId": "okx_bot"
-    },
-    {
-      "key": "referral:beincom:join_sekarang:2026-12-13",
-      "at": "2026-12-13T02:45:44.411Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1496,
-      "projectId": "beincom"
     }
   ],
   "recentNewsUrls": [
@@ -26,41 +26,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "slots": [
       {
         "time": "09:00",
-        "kind": "referral",
-        "projectId": "grass",
-        "angle": "saldo_usdc_sol",
-        "variant": 38486,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+        "kind": "crypto",
+        "cryptoCategory": "topcoin"
       },
       {
         "time": "13:00",
         "kind": "referral",
-        "projectId": "okx_bot",
-        "angle": "bot_otomatis",
-        "variant": 39617,
-        "copyStyleId": "C",
-        "copyStyleName": "Gaya C (Update / Social Proof)"
+        "projectId": "honeygain",
+        "angle": "bonus_daftar",
+        "variant": 2949,
+        "copyStyleId": "E",
+        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       },
       {
         "time": "19:00",
         "kind": "referral",
-        "projectId": "chainers",
-        "angle": "bukti_withdraw",
-        "variant": 20519,
+        "projectId": "grass",
+        "angle": "bagi_internet",
+        "variant": 60859,
         "copyStyleId": "E",
         "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       },
       {
         "time": "21:00",
-        "kind": "crypto",
-        "cryptoCategory": "topcoin"
+        "kind": "referral",
+        "projectId": "beincom",
+        "angle": "komunitas",
+        "variant": 69904,
+        "copyStyleId": "E",
+        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       }
     ],
-    "createdAt": "2026-12-14T07:42:05.512Z"
+    "createdAt": "2026-12-15T04:56:54.751Z"
   }
 }
