@@ -1,24 +1,16 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-15-09:00",
-  "lastPostedAt": "2026-12-15T04:57:05.188Z",
+  "lastPostedSlot": "2026-12-16-19:00",
+  "lastPostedAt": "2026-12-16T12:16:02.861Z",
   "recentContent": [
     {
-      "key": "topcoin:2026-12-15:b1",
-      "at": "2026-12-15T04:57:05.188Z",
-      "category": "topcoin",
-      "chatId": "@jfnetworknet",
-      "messageId": 1499,
-      "projectId": null
-    },
-    {
-      "key": "referral:okx_bot:bot_otomatis:2026-12-14",
-      "at": "2026-12-14T07:42:10.963Z",
+      "key": "referral:honeygain:passive_bandwidth:2026-12-16",
+      "at": "2026-12-16T12:16:02.860Z",
       "category": "referral",
       "chatId": "@jfnetworknet",
-      "messageId": 1497,
-      "projectId": "okx_bot"
+      "messageId": 1504,
+      "projectId": "honeygain"
     }
   ],
   "recentNewsUrls": [
@@ -26,41 +18,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "slots": [
       {
         "time": "09:00",
         "kind": "crypto",
-        "cryptoCategory": "topcoin"
+        "cryptoCategory": "spot"
       },
       {
         "time": "13:00",
         "kind": "referral",
-        "projectId": "honeygain",
-        "angle": "bonus_daftar",
-        "variant": 2949,
+        "projectId": "grass",
+        "angle": "otomatis_gratis",
+        "variant": 99184,
         "copyStyleId": "E",
         "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       },
       {
         "time": "19:00",
         "kind": "referral",
-        "projectId": "grass",
-        "angle": "bagi_internet",
-        "variant": 60859,
-        "copyStyleId": "E",
-        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
+        "projectId": "honeygain",
+        "angle": "passive_bandwidth",
+        "variant": 90040,
+        "copyStyleId": "A",
+        "copyStyleName": "Gaya A (Storytelling / Relatable)"
       },
       {
         "time": "21:00",
         "kind": "referral",
-        "projectId": "beincom",
-        "angle": "komunitas",
-        "variant": 69904,
-        "copyStyleId": "E",
-        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
+        "projectId": "okx_bot",
+        "angle": "tanpa_pantau_chart",
+        "variant": 43680,
+        "copyStyleId": "A",
+        "copyStyleName": "Gaya A (Storytelling / Relatable)"
       }
     ],
-    "createdAt": "2026-12-15T04:56:54.751Z"
+    "createdAt": "2026-12-16T12:15:58.763Z"
   }
 }
