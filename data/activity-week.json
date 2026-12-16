@@ -16,9 +16,9 @@
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 3,
+      "messages": 4,
       "reactions": 0,
-      "score": 6
+      "score": 8
     },
     "8216934979": {
       "id": 8216934979,
@@ -73,9 +73,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "5825610445": {
+      "id": 5825610445,
+      "username": "Draaa03",
+      "firstName": "Indra",
+      "lastName": "Lesmana",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W50",
-  "updatedAt": "2026-12-16T12:01:42.111Z",
+  "updatedAt": "2026-12-16T22:40:48.083Z",
   "chatId": -1002232474263
 }
