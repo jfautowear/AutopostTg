@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-17-09:00",
-  "lastPostedAt": "2026-12-17T02:15:32.402Z",
+  "lastPostedSlot": "2026-12-17-13:00",
+  "lastPostedAt": "2026-12-17T09:37:37.371Z",
   "recentContent": [
+    {
+      "key": "referral:chainers:bukti_withdraw:2026-12-17",
+      "at": "2026-12-17T09:37:37.371Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1507,
+      "projectId": "chainers"
+    },
     {
       "key": "referral:honeygain:cair_ke_crypto:2026-12-17",
       "at": "2026-12-17T02:15:32.401Z",
