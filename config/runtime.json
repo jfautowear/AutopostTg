@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-17-13:00",
-  "lastPostedAt": "2026-12-17T09:37:37.371Z",
+  "lastPostedSlot": "2026-12-17-21:00",
+  "lastPostedAt": "2026-12-17T16:27:53.251Z",
   "recentContent": [
+    {
+      "key": "spot:Bitget:RWOLF",
+      "at": "2026-12-17T16:27:53.251Z",
+      "category": "spot",
+      "chatId": "@jfnetworknet",
+      "messageId": 1508,
+      "projectId": null
+    },
     {
       "key": "referral:chainers:bukti_withdraw:2026-12-17",
       "at": "2026-12-17T09:37:37.371Z",
