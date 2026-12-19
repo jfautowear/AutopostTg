@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-19-09:00",
-  "lastPostedAt": "2026-12-19T04:56:33.308Z",
+  "lastPostedSlot": "2026-12-19-13:00",
+  "lastPostedAt": "2026-12-19T10:39:04.084Z",
   "recentContent": [
+    {
+      "key": "referral:beincom:wallet_balance:2026-12-19",
+      "at": "2026-12-19T10:39:04.083Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1515,
+      "projectId": "beincom"
+    },
     {
       "key": "referral:okx_bot:grid_dca:2026-12-19",
       "at": "2026-12-19T04:56:33.307Z",
