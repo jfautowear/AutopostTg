@@ -109,9 +109,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "6573667829": {
+      "id": 6573667829,
+      "username": "Ryan0016",
+      "firstName": "Ryan",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W51",
-  "updatedAt": "2026-12-18T23:50:00.116Z",
+  "updatedAt": "2026-12-19T19:03:19.894Z",
   "chatId": -1002232474263
 }
