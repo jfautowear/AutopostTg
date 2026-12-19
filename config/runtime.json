@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-19-13:00",
-  "lastPostedAt": "2026-12-19T10:39:04.084Z",
+  "lastPostedSlot": "2026-12-19-21:00",
+  "lastPostedAt": "2026-12-19T15:49:30.237Z",
   "recentContent": [
+    {
+      "key": "referral:chainers:withdraw_pol_bnb:2026-12-19",
+      "at": "2026-12-19T15:49:30.237Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1517,
+      "projectId": "chainers"
+    },
     {
       "key": "referral:beincom:wallet_balance:2026-12-19",
       "at": "2026-12-19T10:39:04.083Z",
