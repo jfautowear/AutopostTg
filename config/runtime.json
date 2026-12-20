@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-19-21:00",
-  "lastPostedAt": "2026-12-19T15:49:30.237Z",
+  "lastPostedSlot": "2026-12-20-13:00",
+  "lastPostedAt": "2026-12-20T07:55:53.824Z",
   "recentContent": [
+    {
+      "key": "referral:okx_bot:fitur_okx:2026-12-20",
+      "at": "2026-12-20T07:55:53.823Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1519,
+      "projectId": "okx_bot"
+    },
     {
       "key": "referral:chainers:withdraw_pol_bnb:2026-12-19",
       "at": "2026-12-19T15:49:30.237Z",
@@ -29,27 +37,11 @@
       "projectId": "okx_bot"
     },
     {
-      "key": "referral:beincom:join_sekarang:2026-12-18",
-      "at": "2026-12-18T14:55:14.167Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1513,
-      "projectId": "beincom"
-    },
-    {
       "key": "spot:OKX:EGLD",
       "at": "2026-12-18T08:01:57.088Z",
       "category": "spot",
       "chatId": "@jfnetworknet",
       "messageId": 1512,
-      "projectId": null
-    },
-    {
-      "key": "spot:Bitget:RWOLF",
-      "at": "2026-12-17T16:27:53.251Z",
-      "category": "spot",
-      "chatId": "@jfnetworknet",
-      "messageId": 1508,
       "projectId": null
     }
   ],
@@ -58,41 +50,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "slots": [
       {
         "time": "09:00",
-        "kind": "referral",
-        "projectId": "okx_bot",
-        "angle": "grid_dca",
-        "variant": 37471,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
-      },
-      {
-        "time": "13:00",
-        "kind": "referral",
-        "projectId": "beincom",
-        "angle": "wallet_balance",
-        "variant": 79157,
-        "copyStyleId": "C",
-        "copyStyleName": "Gaya C (Update / Social Proof)"
-      },
-      {
-        "time": "19:00",
         "kind": "crypto",
         "cryptoCategory": "topcoin"
       },
       {
-        "time": "21:00",
+        "time": "13:00",
         "kind": "referral",
-        "projectId": "chainers",
-        "angle": "withdraw_pol_bnb",
-        "variant": 90161,
+        "projectId": "okx_bot",
+        "angle": "fitur_okx",
+        "variant": 24866,
         "copyStyleId": "B",
         "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+      },
+      {
+        "time": "19:00",
+        "kind": "referral",
+        "projectId": "grass",
+        "angle": "saldo_usdc_sol",
+        "variant": 38433,
+        "copyStyleId": "D",
+        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
+      },
+      {
+        "time": "21:00",
+        "kind": "referral",
+        "projectId": "honeygain",
+        "angle": "bonus_daftar",
+        "variant": 69389,
+        "copyStyleId": "E",
+        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       }
     ],
-    "createdAt": "2026-12-19T04:56:25.120Z"
+    "createdAt": "2026-12-20T07:55:43.261Z"
   }
 }
