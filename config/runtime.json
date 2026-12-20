@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-20-13:00",
-  "lastPostedAt": "2026-12-20T07:55:53.824Z",
+  "lastPostedSlot": "2026-12-20-21:00",
+  "lastPostedAt": "2026-12-20T14:22:37.846Z",
   "recentContent": [
+    {
+      "key": "referral:honeygain:bonus_daftar:2026-12-20",
+      "at": "2026-12-20T14:22:37.845Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1520,
+      "projectId": "honeygain"
+    },
     {
       "key": "referral:okx_bot:fitur_okx:2026-12-20",
       "at": "2026-12-20T07:55:53.823Z",
@@ -35,14 +43,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1514,
       "projectId": "okx_bot"
-    },
-    {
-      "key": "spot:OKX:EGLD",
-      "at": "2026-12-18T08:01:57.088Z",
-      "category": "spot",
-      "chatId": "@jfnetworknet",
-      "messageId": 1512,
-      "projectId": null
     }
   ],
   "recentNewsUrls": [
