@@ -16,9 +16,9 @@
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 5,
+      "messages": 6,
       "reactions": 0,
-      "score": 10
+      "score": 12
     },
     "8216934979": {
       "id": 8216934979,
@@ -34,9 +34,9 @@
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 6,
+      "messages": 7,
       "reactions": 0,
-      "score": 12
+      "score": 14
     },
     "7485778121": {
       "id": 7485778121,
@@ -121,6 +121,6 @@
     }
   },
   "lastPostedWeekKey": "2026-W51",
-  "updatedAt": "2026-12-19T19:03:19.894Z",
+  "updatedAt": "2026-12-20T00:53:49.948Z",
   "chatId": -1002232474263
 }
