@@ -1,5 +1,5 @@
 {
-  "weekKey": "2026-W51",
+  "weekKey": "2026-W52",
   "chatRef": "@caricuanhp",
   "users": {
     "577408689": {
@@ -7,24 +7,6 @@
       "username": "Anargyadigitizer",
       "firstName": "Gde Mahandika Surya Anarga",
       "lastName": null,
-      "messages": 7,
-      "reactions": 0,
-      "score": 14
-    },
-    "6953094293": {
-      "id": 6953094293,
-      "username": "Agnes1712",
-      "firstName": "Fiqah",
-      "lastName": null,
-      "messages": 6,
-      "reactions": 0,
-      "score": 12
-    },
-    "8216934979": {
-      "id": 8216934979,
-      "username": null,
-      "firstName": "Farizy",
-      "lastName": "Moh Nor",
       "messages": 1,
       "reactions": 0,
       "score": 2
@@ -34,93 +16,12 @@
       "username": "Hari_pornomo",
       "firstName": "Kotaro 👁️",
       "lastName": "Minami",
-      "messages": 7,
-      "reactions": 0,
-      "score": 14
-    },
-    "7485778121": {
-      "id": 7485778121,
-      "username": "GitaOrexn",
-      "firstName": "giiiiiiiiiiiiitttttt",
-      "lastName": "Gita 💰XWorld",
-      "messages": 2,
-      "reactions": 0,
-      "score": 4
-    },
-    "9290198620": {
-      "id": 9290198620,
-      "username": null,
-      "firstName": "mmd",
-      "lastName": "wira",
-      "messages": 3,
-      "reactions": 0,
-      "score": 6
-    },
-    "5826653300": {
-      "id": 5826653300,
-      "username": "PointBlank4",
-      "firstName": "Savior",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "6046806167": {
-      "id": 6046806167,
-      "username": "Andrehalim77",
-      "firstName": "Budi",
-      "lastName": "Santoso PIXLANDS",
-      "messages": 2,
-      "reactions": 0,
-      "score": 4
-    },
-    "5825610445": {
-      "id": 5825610445,
-      "username": "Draaa03",
-      "firstName": "Indra",
-      "lastName": "Lesmana",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7661802183": {
-      "id": 7661802183,
-      "username": "Roopppi",
-      "firstName": "Roopi",
-      "lastName": null,
-      "messages": 3,
-      "reactions": 0,
-      "score": 6
-    },
-    "5978663615": {
-      "id": 5978663615,
-      "username": "Shirou01",
-      "firstName": "Shiro",
-      "lastName": "#TelomonBot",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "6007389920": {
-      "id": 6007389920,
-      "username": "Iwanez",
-      "firstName": "Captain iwank",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "6573667829": {
-      "id": 6573667829,
-      "username": "Ryan0016",
-      "firstName": "Ryan",
-      "lastName": null,
       "messages": 1,
       "reactions": 0,
       "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W51",
-  "updatedAt": "2026-12-20T11:56:55.953Z",
+  "updatedAt": "2026-12-21T04:49:04.347Z",
   "chatId": -1002232474263
 }
