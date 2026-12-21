@@ -19,9 +19,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "6953094293": {
+      "id": 6953094293,
+      "username": "Agnes1712",
+      "firstName": "Fiqah",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W51",
-  "updatedAt": "2026-12-21T04:49:04.347Z",
+  "updatedAt": "2026-12-21T06:46:31.944Z",
   "chatId": -1002232474263
 }
