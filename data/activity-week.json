@@ -55,9 +55,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "5978663615": {
+      "id": 5978663615,
+      "username": "Shirou01",
+      "firstName": "Shiro",
+      "lastName": "#TelomonBot",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W51",
-  "updatedAt": "2026-12-22T02:44:51.816Z",
+  "updatedAt": "2026-12-22T09:36:41.201Z",
   "chatId": -1002232474263
 }
