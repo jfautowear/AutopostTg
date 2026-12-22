@@ -43,9 +43,9 @@
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 2,
+      "messages": 3,
       "reactions": 0,
-      "score": 4
+      "score": 6
     },
     "6046806167": {
       "id": 6046806167,
@@ -64,9 +64,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "8822815116": {
+      "id": 8822815116,
+      "username": null,
+      "firstName": "Sairen",
+      "lastName": "Sai",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W51",
-  "updatedAt": "2026-12-22T09:36:41.201Z",
+  "updatedAt": "2026-12-22T17:14:37.449Z",
   "chatId": -1002232474263
 }
