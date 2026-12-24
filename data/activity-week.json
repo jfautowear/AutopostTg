@@ -34,9 +34,9 @@
       "username": "Agnes1712",
       "firstName": "Fiqah",
       "lastName": null,
-      "messages": 3,
+      "messages": 4,
       "reactions": 0,
-      "score": 6
+      "score": 8
     },
     "7661802183": {
       "id": 7661802183,
@@ -73,9 +73,27 @@
       "messages": 2,
       "reactions": 0,
       "score": 4
+    },
+    "8075661935": {
+      "id": 8075661935,
+      "username": null,
+      "firstName": "Crisnandi",
+      "lastName": "Zalvin",
+      "messages": 2,
+      "reactions": 0,
+      "score": 4
+    },
+    "7027271251": {
+      "id": 7027271251,
+      "username": "p2mcore",
+      "firstName": "Hi",
+      "lastName": "rm",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W51",
-  "updatedAt": "2026-12-24T01:53:59.887Z",
+  "updatedAt": "2026-12-24T06:58:49.319Z",
   "chatId": -1002232474263
 }
