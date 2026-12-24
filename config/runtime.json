@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-23-21:00",
-  "lastPostedAt": "2026-12-23T14:50:18.078Z",
+  "lastPostedSlot": "2026-12-24-13:00",
+  "lastPostedAt": "2026-12-24T08:42:30.731Z",
   "recentContent": [
+    {
+      "key": "referral:honeygain:cair_ke_crypto:2026-12-24",
+      "at": "2026-12-24T08:42:30.730Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1535,
+      "projectId": "honeygain"
+    },
     {
       "key": "referral:chainers:withdraw_pol_bnb:2026-12-23",
       "at": "2026-12-23T14:50:18.078Z",
@@ -19,22 +27,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1530,
       "projectId": "honeygain"
-    },
-    {
-      "key": "referral:honeygain:bonus_daftar:2026-12-22",
-      "at": "2026-12-22T11:22:27.622Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1527,
-      "projectId": "honeygain"
-    },
-    {
-      "key": "referral:beincom:komunitas:2026-12-22",
-      "at": "2026-12-22T03:50:24.692Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1525,
-      "projectId": "beincom"
     }
   ],
   "recentNewsUrls": [
@@ -42,41 +34,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "slots": [
       {
         "time": "09:00",
-        "kind": "referral",
-        "projectId": "beincom",
-        "angle": "airdrop_klaim",
-        "variant": 1100,
-        "copyStyleId": "A",
-        "copyStyleName": "Gaya A (Storytelling / Relatable)"
+        "kind": "crypto",
+        "cryptoCategory": "topcoin"
       },
       {
         "time": "13:00",
         "kind": "referral",
         "projectId": "honeygain",
         "angle": "cair_ke_crypto",
-        "variant": 28117,
-        "copyStyleId": "C",
-        "copyStyleName": "Gaya C (Update / Social Proof)"
+        "variant": 5591,
+        "copyStyleId": "B",
+        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
       },
       {
         "time": "19:00",
-        "kind": "crypto",
-        "cryptoCategory": "topcoin"
+        "kind": "referral",
+        "projectId": "grass",
+        "angle": "bagi_internet",
+        "variant": 12561,
+        "copyStyleId": "B",
+        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
       },
       {
         "time": "21:00",
         "kind": "referral",
         "projectId": "chainers",
-        "angle": "withdraw_pol_bnb",
-        "variant": 23880,
-        "copyStyleId": "A",
-        "copyStyleName": "Gaya A (Storytelling / Relatable)"
+        "angle": "bukti_withdraw",
+        "variant": 85502,
+        "copyStyleId": "C",
+        "copyStyleName": "Gaya C (Update / Social Proof)"
       }
     ],
-    "createdAt": "2026-12-23T07:06:18.912Z"
+    "createdAt": "2026-12-24T08:42:24.207Z"
   }
 }
