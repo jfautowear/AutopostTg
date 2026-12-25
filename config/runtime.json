@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-25-09:00",
-  "lastPostedAt": "2026-12-25T02:25:44.863Z",
+  "lastPostedSlot": "2026-12-25-13:00",
+  "lastPostedAt": "2026-12-25T10:16:15.151Z",
   "recentContent": [
+    {
+      "key": "referral:grass:otomatis_gratis:2026-12-25",
+      "at": "2026-12-25T10:16:15.151Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1541,
+      "projectId": "grass"
+    },
     {
       "key": "spot:Bitget:RXIFR",
       "at": "2026-12-25T02:25:44.862Z",
@@ -27,14 +35,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1535,
       "projectId": "honeygain"
-    },
-    {
-      "key": "referral:chainers:withdraw_pol_bnb:2026-12-23",
-      "at": "2026-12-23T14:50:18.078Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1532,
-      "projectId": "chainers"
     }
   ],
   "recentNewsUrls": [
