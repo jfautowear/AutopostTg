@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-26-09:00",
-  "lastPostedAt": "2026-12-26T02:54:20.063Z",
+  "lastPostedSlot": "2026-12-26-13:00",
+  "lastPostedAt": "2026-12-26T09:44:22.272Z",
   "recentContent": [
+    {
+      "key": "referral:chainers:main_gratis:2026-12-26",
+      "at": "2026-12-26T09:44:22.271Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1545,
+      "projectId": "chainers"
+    },
     {
       "key": "referral:okx_bot:bot_otomatis:2026-12-26",
       "at": "2026-12-26T02:54:20.063Z",
@@ -27,14 +35,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1539,
       "projectId": null
-    },
-    {
-      "key": "referral:chainers:bukti_withdraw:2026-12-24",
-      "at": "2026-12-24T16:22:15.752Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1536,
-      "projectId": "chainers"
     }
   ],
   "recentNewsUrls": [
