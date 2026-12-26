@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-26-13:00",
-  "lastPostedAt": "2026-12-26T09:44:22.272Z",
+  "lastPostedSlot": "2026-12-26-21:00",
+  "lastPostedAt": "2026-12-26T16:15:33.575Z",
   "recentContent": [
+    {
+      "key": "spot:OKX:MOVE",
+      "at": "2026-12-26T16:15:33.574Z",
+      "category": "spot",
+      "chatId": "@jfnetworknet",
+      "messageId": 1547,
+      "projectId": null
+    },
     {
       "key": "referral:chainers:main_gratis:2026-12-26",
       "at": "2026-12-26T09:44:22.271Z",
