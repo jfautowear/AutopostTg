@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-27-21:00",
-  "lastPostedAt": "2026-12-27T14:26:55.604Z",
+  "lastPostedSlot": "2026-12-28-13:00",
+  "lastPostedAt": "2026-12-28T06:01:27.779Z",
   "recentContent": [
+    {
+      "key": "referral:grass:otomatis_gratis:2026-12-28",
+      "at": "2026-12-28T06:01:27.778Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1553,
+      "projectId": "grass"
+    },
     {
       "key": "topcoin:2026-12-27:b3",
       "at": "2026-12-27T14:26:55.604Z",
@@ -27,22 +35,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1547,
       "projectId": null
-    },
-    {
-      "key": "referral:chainers:main_gratis:2026-12-26",
-      "at": "2026-12-26T09:44:22.271Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1545,
-      "projectId": "chainers"
-    },
-    {
-      "key": "referral:okx_bot:bot_otomatis:2026-12-26",
-      "at": "2026-12-26T02:54:20.063Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1544,
-      "projectId": "okx_bot"
     }
   ],
   "recentNewsUrls": [
@@ -50,41 +42,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "slots": [
       {
         "time": "09:00",
         "kind": "referral",
-        "projectId": "grass",
-        "angle": "otomatis_gratis",
-        "variant": 63877,
-        "copyStyleId": "C",
-        "copyStyleName": "Gaya C (Update / Social Proof)"
-      },
-      {
-        "time": "13:00",
-        "kind": "referral",
-        "projectId": "chainers",
-        "angle": "urus_kebun",
-        "variant": 44710,
-        "copyStyleId": "A",
-        "copyStyleName": "Gaya A (Storytelling / Relatable)"
-      },
-      {
-        "time": "19:00",
-        "kind": "referral",
-        "projectId": "okx_bot",
-        "angle": "bot_otomatis",
-        "variant": 92563,
+        "projectId": "honeygain",
+        "angle": "passive_bandwidth",
+        "variant": 66203,
         "copyStyleId": "D",
         "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
-        "time": "21:00",
+        "time": "13:00",
+        "kind": "referral",
+        "projectId": "grass",
+        "angle": "otomatis_gratis",
+        "variant": 3801,
+        "copyStyleId": "B",
+        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+      },
+      {
+        "time": "19:00",
         "kind": "crypto",
         "cryptoCategory": "topcoin"
+      },
+      {
+        "time": "21:00",
+        "kind": "referral",
+        "projectId": "beincom",
+        "angle": "airdrop_klaim",
+        "variant": 58851,
+        "copyStyleId": "B",
+        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
       }
     ],
-    "createdAt": "2026-12-27T07:02:34.991Z"
+    "createdAt": "2026-12-28T06:01:22.350Z"
   }
 }
