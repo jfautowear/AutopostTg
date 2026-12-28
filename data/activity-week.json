@@ -1,16 +1,7 @@
 {
-  "weekKey": "2026-W52",
+  "weekKey": "2026-W53",
   "chatRef": "@caricuanhp",
   "users": {
-    "577408689": {
-      "id": 577408689,
-      "username": "Anargyadigitizer",
-      "firstName": "Gde Mahandika Surya Anarga",
-      "lastName": null,
-      "messages": 6,
-      "reactions": 0,
-      "score": 12
-    },
     "795586531": {
       "id": 795586531,
       "username": "Yoffischivenhauer",
@@ -19,108 +10,9 @@
       "messages": 2,
       "reactions": 0,
       "score": 4
-    },
-    "1527905631": {
-      "id": 1527905631,
-      "username": "mangden_mangden",
-      "firstName": "appanya bima💎 Earn GRAM 💎 t.me/GramOpusBot/app?startapp=bio_SW8W",
-      "lastName": null,
-      "messages": 6,
-      "reactions": 0,
-      "score": 12
-    },
-    "7330797950": {
-      "id": 7330797950,
-      "username": "Hari_pornomo",
-      "firstName": "Kotaro 👁️",
-      "lastName": "Minami",
-      "messages": 7,
-      "reactions": 0,
-      "score": 14
-    },
-    "6953094293": {
-      "id": 6953094293,
-      "username": "Agnes1712",
-      "firstName": "Fiqah",
-      "lastName": null,
-      "messages": 7,
-      "reactions": 0,
-      "score": 14
-    },
-    "7661802183": {
-      "id": 7661802183,
-      "username": "Roopppi",
-      "firstName": "Roopi",
-      "lastName": null,
-      "messages": 12,
-      "reactions": 0,
-      "score": 24
-    },
-    "6046806167": {
-      "id": 6046806167,
-      "username": "Andrehalim77",
-      "firstName": "Budi",
-      "lastName": "Santoso PIXLANDS",
-      "messages": 7,
-      "reactions": 0,
-      "score": 14
-    },
-    "5978663615": {
-      "id": 5978663615,
-      "username": "Shirou01",
-      "firstName": "Shiro",
-      "lastName": "#TelomonBot",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "8822815116": {
-      "id": 8822815116,
-      "username": null,
-      "firstName": "Sairen",
-      "lastName": "Sai",
-      "messages": 3,
-      "reactions": 0,
-      "score": 6
-    },
-    "8075661935": {
-      "id": 8075661935,
-      "username": null,
-      "firstName": "Crisnandi",
-      "lastName": "Zalvin",
-      "messages": 4,
-      "reactions": 0,
-      "score": 8
-    },
-    "7027271251": {
-      "id": 7027271251,
-      "username": "p2mcore",
-      "firstName": "Hi",
-      "lastName": "rm",
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "8188729452": {
-      "id": 8188729452,
-      "username": "Ririnyuniar",
-      "firstName": "Ｈａｍｂａ Ａｌｌａｈ 🪱",
-      "lastName": null,
-      "messages": 1,
-      "reactions": 0,
-      "score": 2
-    },
-    "7434001366": {
-      "id": 7434001366,
-      "username": "Zz3b0",
-      "firstName": "Lathif lathifh",
-      "lastName": null,
-      "messages": 5,
-      "reactions": 0,
-      "score": 10
     }
   },
   "lastPostedWeekKey": "2026-W52",
-  "updatedAt": "2026-12-27T15:43:58.526Z",
+  "updatedAt": "2026-12-28T00:01:33.216Z",
   "chatId": -1002232474263
 }
