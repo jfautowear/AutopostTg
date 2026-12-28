@@ -2,6 +2,15 @@
   "weekKey": "2026-W53",
   "chatRef": "@caricuanhp",
   "users": {
+    "577408689": {
+      "id": 577408689,
+      "username": "Anargyadigitizer",
+      "firstName": "Gde Mahandika Surya Anarga",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
     "795586531": {
       "id": 795586531,
       "username": "Yoffischivenhauer",
@@ -10,9 +19,54 @@
       "messages": 2,
       "reactions": 0,
       "score": 4
+    },
+    "6046806167": {
+      "id": 6046806167,
+      "username": "Andrehalim77",
+      "firstName": "Budi",
+      "lastName": "Santoso PIXLANDS",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
+    "7330797950": {
+      "id": 7330797950,
+      "username": "Hari_pornomo",
+      "firstName": "Hari",
+      "lastName": "Pornomo",
+      "messages": 2,
+      "reactions": 0,
+      "score": 4
+    },
+    "6953094293": {
+      "id": 6953094293,
+      "username": "Agnes1712",
+      "firstName": "Fiqah",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
+    "8188729452": {
+      "id": 8188729452,
+      "username": "Ririnyuniar",
+      "firstName": "Ｈａｍｂａ Ａｌｌａｈ ⏳MY AGE APP",
+      "lastName": null,
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
+    },
+    "8822815116": {
+      "id": 8822815116,
+      "username": null,
+      "firstName": "Sairen",
+      "lastName": "Sai",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W52",
-  "updatedAt": "2026-12-28T00:01:33.216Z",
+  "updatedAt": "2026-12-28T06:11:37.583Z",
   "chatId": -1002232474263
 }
