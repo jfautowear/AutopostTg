@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-28-13:00",
-  "lastPostedAt": "2026-12-28T06:01:27.779Z",
+  "lastPostedSlot": "2026-12-28-21:00",
+  "lastPostedAt": "2026-12-28T16:20:25.400Z",
   "recentContent": [
+    {
+      "key": "referral:beincom:airdrop_klaim:2026-12-28",
+      "at": "2026-12-28T16:20:25.399Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1555,
+      "projectId": "beincom"
+    },
     {
       "key": "referral:grass:otomatis_gratis:2026-12-28",
       "at": "2026-12-28T06:01:27.778Z",
@@ -13,28 +21,12 @@
       "projectId": "grass"
     },
     {
-      "key": "topcoin:2026-12-27:b3",
-      "at": "2026-12-27T14:26:55.604Z",
-      "category": "topcoin",
-      "chatId": "@jfnetworknet",
-      "messageId": 1550,
-      "projectId": null
-    },
-    {
       "key": "referral:chainers:urus_kebun:2026-12-27",
       "at": "2026-12-27T07:02:38.884Z",
       "category": "referral",
       "chatId": "@jfnetworknet",
       "messageId": 1549,
       "projectId": "chainers"
-    },
-    {
-      "key": "spot:OKX:MOVE",
-      "at": "2026-12-26T16:15:33.574Z",
-      "category": "spot",
-      "chatId": "@jfnetworknet",
-      "messageId": 1547,
-      "projectId": null
     }
   ],
   "recentNewsUrls": [
