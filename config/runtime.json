@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-30-13:00",
-  "lastPostedAt": "2026-12-30T06:00:20.975Z",
+  "lastPostedSlot": "2026-12-30-21:00",
+  "lastPostedAt": "2026-12-30T14:04:31.805Z",
   "recentContent": [
+    {
+      "key": "referral:okx_bot:tanpa_pantau_chart:2026-12-30",
+      "at": "2026-12-30T14:04:31.805Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1566,
+      "projectId": "okx_bot"
+    },
     {
       "key": "referral:grass:otomatis_gratis:2026-12-30",
       "at": "2026-12-30T06:00:20.975Z",
