@@ -25,9 +25,9 @@
       "username": "Andrehalim77",
       "firstName": "Budi",
       "lastName": "Santoso PIXLANDS",
-      "messages": 4,
+      "messages": 5,
       "reactions": 0,
-      "score": 8
+      "score": 10
     },
     "7330797950": {
       "id": 7330797950,
@@ -52,9 +52,9 @@
       "username": "Ririnyuniar",
       "firstName": "Ｈａｍｂａ Ａｌｌａｈ ⏳MY AGE APP",
       "lastName": null,
-      "messages": 1,
+      "messages": 2,
       "reactions": 0,
-      "score": 2
+      "score": 4
     },
     "8822815116": {
       "id": 8822815116,
@@ -82,9 +82,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "8602610660": {
+      "id": 8602610660,
+      "username": null,
+      "firstName": "Wrong",
+      "lastName": "Not",
+      "messages": 1,
+      "reactions": 0,
+      "score": 2
     }
   },
   "lastPostedWeekKey": "2026-W52",
-  "updatedAt": "2026-12-30T02:55:23.732Z",
+  "updatedAt": "2026-12-30T10:26:48.672Z",
   "chatId": -1002232474263
 }
