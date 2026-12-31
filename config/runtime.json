@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2026-12-30-21:00",
-  "lastPostedAt": "2026-12-30T14:04:31.805Z",
+  "lastPostedSlot": "2026-12-31-13:00",
+  "lastPostedAt": "2026-12-31T09:16:19.324Z",
   "recentContent": [
+    {
+      "key": "referral:beincom:wallet_balance:2026-12-31",
+      "at": "2026-12-31T09:16:19.324Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1568,
+      "projectId": "beincom"
+    },
     {
       "key": "referral:okx_bot:tanpa_pantau_chart:2026-12-30",
       "at": "2026-12-30T14:04:31.805Z",
@@ -19,14 +27,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1563,
       "projectId": "grass"
-    },
-    {
-      "key": "referral:honeygain:passive_bandwidth:2026-12-29",
-      "at": "2026-12-29T08:09:44.298Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1559,
-      "projectId": "honeygain"
     }
   ],
   "recentNewsUrls": [
@@ -34,41 +34,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "slots": [
       {
         "time": "09:00",
         "kind": "crypto",
-        "cryptoCategory": "topcoin"
+        "cryptoCategory": "spot"
       },
       {
         "time": "13:00",
         "kind": "referral",
-        "projectId": "grass",
-        "angle": "otomatis_gratis",
-        "variant": 26752,
-        "copyStyleId": "C",
-        "copyStyleName": "Gaya C (Update / Social Proof)"
+        "projectId": "beincom",
+        "angle": "wallet_balance",
+        "variant": 83304,
+        "copyStyleId": "E",
+        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
       },
       {
         "time": "19:00",
         "kind": "referral",
-        "projectId": "chainers",
-        "angle": "urus_kebun",
-        "variant": 51722,
-        "copyStyleId": "C",
-        "copyStyleName": "Gaya C (Update / Social Proof)"
+        "projectId": "grass",
+        "angle": "airdrop_cuan",
+        "variant": 74118,
+        "copyStyleId": "D",
+        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
         "time": "21:00",
         "kind": "referral",
         "projectId": "okx_bot",
         "angle": "tanpa_pantau_chart",
-        "variant": 86874,
-        "copyStyleId": "E",
-        "copyStyleName": "Gaya E (To-The-Point / Bullet Points)"
+        "variant": 66325,
+        "copyStyleId": "A",
+        "copyStyleName": "Gaya A (Storytelling / Relatable)"
       }
     ],
-    "createdAt": "2026-12-30T06:00:17.862Z"
+    "createdAt": "2026-12-31T09:16:15.730Z"
   }
 }
