@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2027-01-01-21:00",
-  "lastPostedAt": "2027-01-01T15:44:33.089Z",
+  "lastPostedSlot": "2027-01-02-09:00",
+  "lastPostedAt": "2027-01-02T03:19:31.912Z",
   "recentContent": [
+    {
+      "key": "referral:chainers:urus_kebun:2027-01-02",
+      "at": "2027-01-02T03:19:31.912Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1573,
+      "projectId": "chainers"
+    },
     {
       "key": "referral:chainers:withdraw_pol_bnb:2027-01-01",
       "at": "2027-01-01T15:44:33.089Z",
@@ -19,14 +27,6 @@
       "chatId": "@jfnetworknet",
       "messageId": 1571,
       "projectId": "beincom"
-    },
-    {
-      "key": "referral:beincom:wallet_balance:2026-12-31",
-      "at": "2026-12-31T09:16:19.324Z",
-      "category": "referral",
-      "chatId": "@jfnetworknet",
-      "messageId": 1568,
-      "projectId": "beincom"
     }
   ],
   "recentNewsUrls": [
@@ -34,41 +34,41 @@
   ],
   "lastNewsAt": "2026-10-26T06:01:41.735Z",
   "dailyPlan": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "slots": [
       {
         "time": "09:00",
         "kind": "referral",
-        "projectId": "grass",
-        "angle": "otomatis_gratis",
-        "variant": 10706,
-        "copyStyleId": "B",
-        "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
+        "projectId": "chainers",
+        "angle": "urus_kebun",
+        "variant": 88848,
+        "copyStyleId": "D",
+        "copyStyleName": "Gaya D (FOMO Halus / Peluang Awal)"
       },
       {
         "time": "13:00",
         "kind": "referral",
+        "projectId": "grass",
+        "angle": "airdrop_cuan",
+        "variant": 27675,
+        "copyStyleId": "A",
+        "copyStyleName": "Gaya A (Storytelling / Relatable)"
+      },
+      {
+        "time": "19:00",
+        "kind": "referral",
         "projectId": "beincom",
-        "angle": "airdrop_klaim",
-        "variant": 96286,
+        "angle": "join_sekarang",
+        "variant": 93661,
         "copyStyleId": "B",
         "copyStyleName": "Gaya B (Edukasi Singkat / Insight)"
       },
       {
-        "time": "19:00",
-        "kind": "crypto",
-        "cryptoCategory": "spot"
-      },
-      {
         "time": "21:00",
-        "kind": "referral",
-        "projectId": "chainers",
-        "angle": "withdraw_pol_bnb",
-        "variant": 52090,
-        "copyStyleId": "A",
-        "copyStyleName": "Gaya A (Storytelling / Relatable)"
+        "kind": "crypto",
+        "cryptoCategory": "topcoin"
       }
     ],
-    "createdAt": "2027-01-01T06:35:14.418Z"
+    "createdAt": "2027-01-02T03:19:26.686Z"
   }
 }
