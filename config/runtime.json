@@ -1,9 +1,17 @@
 {
   "exchangeSource": "auto",
   "updatedAt": null,
-  "lastPostedSlot": "2027-01-02-09:00",
-  "lastPostedAt": "2027-01-02T03:19:31.912Z",
+  "lastPostedSlot": "2027-01-02-13:00",
+  "lastPostedAt": "2027-01-02T11:18:34.547Z",
   "recentContent": [
+    {
+      "key": "referral:grass:airdrop_cuan:2027-01-02",
+      "at": "2027-01-02T11:18:34.547Z",
+      "category": "referral",
+      "chatId": "@jfnetworknet",
+      "messageId": 1575,
+      "projectId": "grass"
+    },
     {
       "key": "referral:chainers:urus_kebun:2027-01-02",
       "at": "2027-01-02T03:19:31.912Z",
