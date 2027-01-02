@@ -88,9 +88,9 @@
       "username": "Roopppi",
       "firstName": "Roopi",
       "lastName": null,
-      "messages": 1,
+      "messages": 3,
       "reactions": 0,
-      "score": 2
+      "score": 6
     },
     "8602610660": {
       "id": 8602610660,
@@ -112,6 +112,6 @@
     }
   },
   "lastPostedWeekKey": "2026-W53",
-  "updatedAt": "2027-01-02T02:41:40.066Z",
+  "updatedAt": "2027-01-02T07:26:36.375Z",
   "chatId": -1002232474263
 }
