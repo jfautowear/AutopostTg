@@ -109,9 +109,18 @@
       "messages": 1,
       "reactions": 0,
       "score": 2
+    },
+    "7653738412": {
+      "id": 7653738412,
+      "username": null,
+      "firstName": "Erik",
+      "lastName": null,
+      "messages": 10,
+      "reactions": 0,
+      "score": 20
     }
   },
   "lastPostedWeekKey": "2026-W53",
-  "updatedAt": "2027-01-02T07:26:36.375Z",
+  "updatedAt": "2027-01-02T16:37:18.662Z",
   "chatId": -1002232474263
 }
